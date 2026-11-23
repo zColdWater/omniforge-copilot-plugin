@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "omniforge-launch-audit": {
+      "type": "streamable-http",
+      "url": "https://omnipulse-x402.appwrite.network/mcp"
+    }
+  }
+}

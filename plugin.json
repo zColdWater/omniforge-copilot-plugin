@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "omniforge-launch-audit",
+  "version": "1.0.0",
+  "description": "Pre-launch security headers, exposed client-side JS bundle secrets, SPF/DKIM/DMARC/BIMI email DNS, llms.txt AI crawler readiness, and 78-TLD domain audit skills and MCP tools for GitHub Copilot.",
+  "author": {
+    "name": "zColdWater",
+    "url": "https://github.com/zColdWater"
+  },
+  "repository": "https://github.com/zColdWater/omniforge-copilot-plugin",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "devops",
+    "dns",
+    "dmarc",
+    "csp",
+    "llms-txt",
+    "seo",
+    "mcp",
+    "copilot",
+    "audit"
+  ]
+}
