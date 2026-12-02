@@ -1,6 +1,6 @@
 # OmniForge Launch Audit Plugin for GitHub Copilot
 
-Open-source Agent Plugins v1.0.0 bundle connecting GitHub Copilot CLI and Copilot Chat to the zero-auth **OmniForge Launch Audit** remote Streamable HTTP MCP server (`https://omnipulse-x402.appwrite.network/mcp`) plus the `pre-launch-security-audit` workflow skill.
+Open-source Agent Plugins v1.0.0 bundle connecting GitHub Copilot CLI and Copilot Chat to the zero-auth **OmniForge Launch Audit** remote Streamable HTTP MCP server (`https://api.shipbastion.com/mcp`) plus the `pre-launch-security-audit` workflow skill.
 
 ## Included MCP Tools (Read-Only, Zero Authentication)
 

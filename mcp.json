@@ -3,7 +3,7 @@
   "mcpServers": {
     "omniforge-launch-audit": {
       "type": "streamable-http",
-      "url": "https://omnipulse-x402.appwrite.network/mcp"
+      "url": "https://api.shipbastion.com/mcp"
     }
   }
 }
